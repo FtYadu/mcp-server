@@ -1,0 +1,7 @@
+{
+  "DEPLOYPATH": "/home/ftyaduin/git/mcp-server",
+  "task": [
+    "index.php",
+    "images"
+  ]
+}
